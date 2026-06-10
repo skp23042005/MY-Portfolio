@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presentation Designer </title>
+    <link rel="stylesheet" href="form2.css">
+</head>
+<body>
+    <header>
+        <h1 >Presentation Designer </h1>
+        <div class="logos">
+            <img src="/assets/images/whatsapp-icon-.jpg" alt="Logo 1" class="logo">
+            <img src="/assets/images/instagram-icon.jpg" alt="Logo 2" class="logo">
+            <img src="/assets/images/facebool logo.jpg" alt="Logo 3" class="logo">
+        </div>
+    </header>
+
+    <section id="user-form">
+        <h2>Submit Your Information</h2>
+        <form id="resumeForm">
+            
+            
+            <fieldset>
+                <legend>Personal Information</legend>
+                <div class="form-group">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone:</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="location">Location:</label>
+                    <input type="text" id="location" name="location" required>
+                </div>
+                <div class="form-group">
+                    <label for="linkedin">LinkedIn:</label>
+                    <input type="url" id="linkedin" name="linkedin" required>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Summary</legend>
+                <div class="form-group">
+                    <textarea id="summary" name="summary" rows="4" required></textarea>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Experience</legend>
+                <div class="form-group">
+                    <textarea id="experience" name="experience" rows="8" required></textarea>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Skills</legend>
+                <div class="form-group">
+                    <textarea id="skills" name="skills" rows="4" required></textarea>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Languages</legend>
+                <div class="form-group">
+                    <textarea id="languages" name="languages" rows="2" required></textarea>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Hobbies</legend>
+                <div class="form-group">
+                    <textarea id="hobbies" name="hobbies" rows="2" required></textarea>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Education</legend>
+                <div class="form-group">
+                    <textarea id="education" name="education" rows="4" required></textarea>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Projects</legend>
+                <div class="form-group">
+                    <textarea id="projects" name="projects" rows="4" required></textarea>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Awards</legend>
+                <div class="form-group">
+                    <textarea id="awards" name="awards" rows="2" required></textarea>
+                </div>
+            </fieldset>
+            
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <script src="/assets/js/form2.js"></script>
+</body>
+</html>
